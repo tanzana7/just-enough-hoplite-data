@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any
 
 
-EXPECTED = {"items": 86, "recipes": 74, "redirects": 3, "key_ingredients": 8}
+EXPECTED = {"items": 90, "recipes": 80, "redirects": 4, "key_ingredients": 67}
 
 
 class ValidationError(Exception):

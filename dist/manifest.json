@@ -1,27 +1,27 @@
 {
-  "data_version": 2,
-  "update_available": false,
+  "schema_version": 2,
+  "data_version": 4,
+  "published_at": "2026-12-02T00:00:00Z",
+  "minecraft_versions": {
+    "min_inclusive": "26.3",
+    "max_exclusive": "26.4"
+  },
   "files": [
     {
-      "sha256": "09359158c49c0e22d5dd8f71f52fed66940a4ff20448bb08f7fd787c3cb61dfd",
-      "size": 409358,
-      "url": "https://raw.githubusercontent.com/tanzana7/just-enough-hoplite-data/main/items/hoplite.json"
+      "url": "https://raw.githubusercontent.com/tanzana7/just-enough-hoplite-data/0000000000000000000000000000000000000000/items/hoplite.json",
+      "size": 398178,
+      "sha256": "ddbce234642c825f956314c235491d94b5c08d46aead998349fc3283661bd979"
     },
     {
-      "sha256": "95fdd4281def24613ac75de8db511527ba5f64b5acb48df965150853cf141340",
-      "size": 109241,
-      "url": "https://raw.githubusercontent.com/tanzana7/just-enough-hoplite-data/main/recipes/hoplite.json"
+      "url": "https://raw.githubusercontent.com/tanzana7/just-enough-hoplite-data/0000000000000000000000000000000000000000/recipes/hoplite.json",
+      "size": 94722,
+      "sha256": "6c0587ca2712b012235a41c4bd67558c268d1077e21101be457ad34f804fd803"
     }
   ],
   "id_redirects": {
     "hoplite:emerald_blade": "hoplite:emerald_sword",
+    "hoplite:fountain_of_fate": "hoplite:fountain_of_youth",
     "hoplite:headhunter_chestpiece": "hoplite:headhunters_might",
     "hoplite:reapers_scythe": "hoplite:reaper_scythe"
-  },
-  "minecraft_versions": {
-    "max_exclusive": "26.4",
-    "min_inclusive": "26.3"
-  },
-  "published_at": "2026-10-19T00:00:00Z",
-  "schema_version": 2
+  }
 }
